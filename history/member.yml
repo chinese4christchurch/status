@@ -1,7 +1,7 @@
 url: $MEMBER
-status: down
-code: 503
-responseTime: 47
-lastUpdated: 2026-12-31T08:17:55.531Z
+status: up
+code: 200
+responseTime: 149
+lastUpdated: 2026-12-31T22:23:22.768Z
 startTime: 2026-07-04T06:18:15.117Z
 generator: Upptime <https://github.com/upptime/upptime>
